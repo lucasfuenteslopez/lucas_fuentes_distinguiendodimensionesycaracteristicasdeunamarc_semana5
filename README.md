@@ -1,0 +1,2 @@
+# lucas_fuentes_distinguiendodimensionesycaracteristicasdeunamarc_semana5
+sumativa 2
